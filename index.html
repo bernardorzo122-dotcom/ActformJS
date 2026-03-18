@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Student Registration</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+  <h2>Student Registration Form</h2>
+
+  <form id="registrationForm" autocomplete="on">
+
+    <div class="form-group">
+      <label>First Name *</label>
+      <input type="text" id="firstName" name="firstName" autocomplete="given-name" required />
+      <small class="error"></small>
+    </div>
+
+    <div class="form-group">
+      <label>Middle Name</label>
+      <input type="text" id="middleName" name="middleName" autocomplete="additional-name" />
+      <small class="error"></small>
+    </div>
+
+    <div class="form-group">
+      <label>Last Name *</label>
+      <input type="text" id="lastName" name="lastName" autocomplete="family-name" required />
+      <small class="error"></small>
+    </div>
+
+    <div class="form-group">
+      <label>Course *</label>
+      <select id="course" name="course" required>
+        <option value="">Select Course</option>
+        <option>BS Computer Science</option>
+        <option>BS Information Technology</option>
+        <option>BS Information Systems</option>
+      </select>
+      <small class="error"></small>
+    </div>
+
+    <div class="form-group">
+      <label>Password *</label>
+      <div class="password-wrapper">
+        <input type="password" id="password" name="password" autocomplete="new-password" required />
+        <span class="eye-icon" onclick="togglePassword('password')">&#128065;</span>
+      </div>
+      <div id="strengthBar"><div id="strengthFill"></div></div>
+      <small id="strengthText"></small>
+      <small class="error"></small>
+    </div>
+
+    <div class="form-group">
+      <label>Confirm Password *</label>
+      <div class="password-wrapper">
+        <input type="password" id="confirmPassword" name="confirmPassword" autocomplete="new-password" required />
+        <span class="eye-icon" onclick="togglePassword('confirmPassword')">&#128065;</span>
+      </div>
+      <small id="confirmError" class="error"></small>
+    </div>
+
+    <div class="form-group">
+      <label>Gender *</label>
+      <div>
+        <label class="radio-container">
+          Male
+          <input type="radio" name="gender" value="Male" />
+          <span class="custom-radio"></span>
+        </label>
+        <label class="radio-container" style="margin-left: 20px;">
+          Female
+          <input type="radio" name="gender" value="Female" />
+          <span class="custom-radio"></span>
+        </label>
+      </div>
+      <small class="error"></small>
+    </div>
+
+    <div class="form-group">
+      <input type="checkbox" id="terms" name="terms" />
+      <label>I accept Terms & Conditions *</label>
+      <small class="error"></small>
+    </div>
+
+    <button type="submit">Register</button>
+
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
